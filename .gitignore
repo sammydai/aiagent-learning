@@ -1,0 +1,24 @@
+# Local IDE configuration and credentials
+.idea/
+.run/
+.env
+.env.*
+!.env.example
+
+# Python environments and generated files
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+build/
+dist/
+*.egg-info/
+/index.npz
+
+# macOS
+.DS_Store
